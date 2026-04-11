@@ -92,12 +92,16 @@ python video_test.py
 - Works in real-time scenarios (extendable)
 
 ---
+## 📂 Dataset
+🔗 [Download Dataset](https://drive.google.com/file/d/1ooHv3ehP_xlovNjQS3dtaVq4FKKBKGpr/view?usp=sharing)
+
+---
 
 📸 Results
 
 <p align="center">
-  <img src="samples/result1.jpg" width="400"/>
-  <img src="samples/result2.jpg" width="400"/>
+  <img src="sample/result1.jpg" width="400"/>
+  <img src="sample/result2.jpg" width="400"/>
 </p>---
 
 🎯 Applications
