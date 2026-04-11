@@ -4,14 +4,14 @@ AI-based helmet detection using computer vision
 
 helmet-detection-system/
 │
-├── train_model.py        # Model training script
-├── image_test.py         # Test on images
-├── video_test.py         # Test on videos
-├── models/               # Saved trained model
-├── samples/              # Sample inputs
+├── train_model.ipynb        # Model training script
+├── image_test.py            # Test on images
+├── video_test.py            # Test on videos
+├── models/                  # Saved trained model
+├── samples/                 # Sample inputs
 │
-├── requirements.txt      # Dependencies
-├── README.md             # Project documentation
+├── requirements.txt         # Dependencies
+├── README.md                # Project documentation
 
 
 🪖 Helmet Detection System using AI/ML
@@ -35,7 +35,7 @@ This project detects whether a person is wearing a helmet using computer vision 
 
 📂 Project Structure
 
-- train_model.py → Train the model
+- train_model.ipynb → Train the model
 - image_test.py → Test on images
 - video_test.py → Test on videos
 
@@ -60,7 +60,7 @@ python video_test.py
 📊 Dataset
 
 Dataset is not included due to size.
-()
+(https://drive.google.com/file/d/1ooHv3ehP_xlovNjQS3dtaVq4FKKBKGpr/view?usp=sharing)
 
 📸 Results
 
